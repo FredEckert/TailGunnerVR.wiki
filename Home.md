@@ -2,7 +2,7 @@ Welcome to the TailGunnerVR wiki!
 
 Road Map:
 
-1. Complete 8/14/17 - Use Audacity to clean up & normalize low quality audio samples obtained from interwebs.  
+1. Complete 8/14/17 - Use Audacity to clean up & normalize low quality audio samples obtained from the interwebs.  
 2. Create empty Unity project and check into GitHub.  
 3. Add sound samples to project.  
 4. Use Blender to draw ships.  
