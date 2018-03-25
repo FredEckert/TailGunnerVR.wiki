@@ -2,7 +2,7 @@ Welcome to the TailGunnerVR wiki!
 
 Road Map:  
 
-Task 6 - Planning 10/05/17 - Add support for Oculus Rift.  
+Task 6 - Complete 03/24/18 - Add support for Oculus Rift.  
 Task 5 - Complete 03/22/18 - Use Vectrosity to display a rotating wireframe cube.  
 Task 4 - Begun 10/05/17 - Use Blender to draw ships.  
 Task 3 - Complete 08/15/17 - Add sound samples to project.  
