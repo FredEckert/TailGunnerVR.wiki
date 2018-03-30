@@ -2,13 +2,25 @@ Welcome to the TailGunnerVR wiki!
 
 Road Map:  
 
-Task 8 - Under review.  
-Task 7 - Complete 03/25/18 - Display all four ships rotating about Y in scene.  
-Task 6 - Complete 03/24/18 - Add support for Oculus Rift.  
-Task 5 - Complete 03/22/18 - Use Vectrosity to display a rotating wireframe cube.  
-Task 4 - Complete 10/05/17 - Use Blender to draw ships (cancel - draft ships worked).  
-Task 3 - Complete 08/15/17 - Add sound samples to project.  
-Task 2 - Complete 08/15/17 - Create empty Unity project and check into GitHub.  
-Task 1 - Complete 08/14/17 - Use Audacity to clean up & normalize low quality audio samples.  
+
+Task 16 - Planning 03/30/18 - Add sounds.  
+Task 15 - Planning 03/30/18 - Add hyperspace receding starfield.  
+Task 14 - Planning 03/30/18 - Add shields.  
+Task 13 - Planning 03/30/18 - Add UI score, shields, and lives textual display.  
+Task 13 - Planning 03/30/18 - Add user input to start game loop.  
+
+Task 12 - Planning 03/30/18 - Add ships trajectory to create full idle loop.  
+Task 11 - Planning 03/30/18 - Add TailGunner flipping banner textual display.  
+Task 10 - Planning 03/30/18 - Add UI score and high score textual display.  
+Task 09 - Planning 03/30/18 - Add game manager to control game.  
+
+Task 08 - Complete 03/29/18 - Add receding starfield.  
+Task 07 - Complete 03/25/18 - Display all four ships rotating about Y in scene.  
+Task 06 - Complete 03/24/18 - Add support for Oculus Rift.  
+Task 05 - Complete 03/22/18 - Use Vectrosity to display a rotating wireframe cube.  
+Task 04 - Complete 10/05/17 - Use Blender to draw ships (cancel - draft ships worked).  
+Task 03 - Complete 08/15/17 - Add sound samples to project.  
+Task 02 - Complete 08/15/17 - Create empty Unity project and check into GitHub.  
+Task 01 - Complete 08/14/17 - Use Audacity to clean up & normalize low quality audio samples.  
 
 
