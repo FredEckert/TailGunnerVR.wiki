@@ -18,7 +18,7 @@ Task 08 - Complete 03/29/18 - Add receding starfield.
 Task 07 - Complete 03/25/18 - Display all four ships rotating about Y in scene.  
 Task 06 - Complete 03/24/18 - Add support for Oculus Rift.  
 Task 05 - Complete 03/22/18 - Use Vectrosity to display a rotating wireframe cube.  
-Task 04 - Complete 10/05/17 - Use Blender to draw ships (cancel - draft ships worked).  
+Task 04 - Complete 10/05/17 - Use Blender to draw ships (canceled - draft ships worked).  
 Task 03 - Complete 08/15/17 - Add sound samples to project.  
 Task 02 - Complete 08/15/17 - Create empty Unity project and check into GitHub.  
 Task 01 - Complete 08/14/17 - Use Audacity to clean up & normalize low quality audio samples.  
