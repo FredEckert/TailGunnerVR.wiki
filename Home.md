@@ -10,7 +10,7 @@ Task 13 - Planning 03/30/18 - Add UI score, shields, and lives textual display.
 Task 13 - Planning 03/30/18 - Add user input to start game loop.  
 
 Task 12 - Planning 03/30/18 - Add ships trajectory to create full idle loop.  
-Task 11 - Planning 03/30/18 - Add TailGunner flipping banner textual display.  
+Task 11 - Started  05/09/18 - Add TailGunner flipping title display.  
 Task 10 - Planning 03/30/18 - Add UI score and high score textual display.  
 Task 09 - Planning 03/30/18 - Add game manager to control game.  
 
