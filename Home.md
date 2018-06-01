@@ -11,7 +11,7 @@ Task 13 - Planning 03/30/18 - Add user input to start game loop.
 
 Task 12 - Planning 03/30/18 - Add ships trajectory to create full idle loop.  
 Task 11 - Reviewing 05/24/18 - Add TailGunner flipping banner title display.  
-Task 10 - Started 05/30/18 - Add UI score and high score textual display.  
+Task 10 - Reviewing 05/31/18 - Add UI score and high score textual display.  
 Task 09 - Started 05/24/18 - Add game manager to control game.  
 
 Task 08 - Complete 03/29/18 - Add receding starfield.  
