@@ -33,6 +33,7 @@ Item 01 - Complete 08/11/18 - Shields audio sample for loop transition pop.
 Item 02 - Planning 08/11/18 - Graphic object (ships, stars, etc) luminance.  
 Item 03 - Planning 08/11/18 - Title banner implementation - hardcoded time/position based.  
 Item 04 - Planning 08/11/18 - Score / Highscore implementation - hardcoded character placement.  
-Item 05 - Planning 08/11/18 - Fight path - not true to original TailGunner.  
-Item 06 - Planning 08/11/18 - Shield collision - not true to original TailGunner.  
+Item 05 - Planning 08/11/18 - LeadInParticle destroy logic - restructure for clarity.  
+Item 06 - Planning 08/11/18 - Fight path - not true to original TailGunner.  
+Item 07 - Planning 08/11/18 - Shield collision - not true to original TailGunner.  
 
