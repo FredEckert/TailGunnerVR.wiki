@@ -3,9 +3,9 @@ Welcome to the TailGunnerVR wiki!
 Road Map:  
 
 Task 20 - Planning 06/06/18 - Add laser cannons.  
-Task 19 - Planning 06/06/18 - Add aiming reticle.  
-Task 18 - Planning 06/06/18 - Animate enemy ship destructon.  
-Task 17 - Planning 06/06/18 - Add destroyed enemy ships.  
+Task 19 - Started 01/03/19 - Add aiming reticle.  
+Task 18 - Started 12/28/18 - Animate enemy ship destruction.  
+Task 17 - Started 12/28/18 - Add destroyed enemy ships.  
 
 Task 16 - Planning 03/30/18 - Add sounds.  
 Task 15 - Planning 03/30/18 - Add hyperspace receding starfield.  
