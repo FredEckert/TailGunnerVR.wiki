@@ -4,8 +4,8 @@ Road Map:
 
 Task 20 - Planning 06/06/18 - Add laser cannons.  
 Task 19 - Started 01/03/19 - Add aiming reticle.  
-Task 18 - Started 12/28/18 - Animate enemy ship destruction.  
-Task 17 - Started 12/28/18 - Add destroyed enemy ships.  
+Task 18 - Reviewing 01/05/19 - Animate enemy ship destruction.  
+Task 17 - Reviewing 01/05/19 - Add destroyed enemy ships.  
 
 Task 16 - Planning 03/30/18 - Add sounds.  
 Task 15 - Planning 03/30/18 - Add hyperspace receding starfield.  
@@ -29,6 +29,7 @@ Task 01 - Complete 08/14/17 - Use Audacity to clean up & normalize low quality a
 
 Quality Review:
 
+Item 08 - Planning 01/05/19 - Update EnemyShip explosion parts to be real ship parts.  
 Item 07 - Planning 08/11/18 - Shield collision - not true to original TailGunner.  
 Item 06 - Planning 08/11/18 - Fight path - not true to original TailGunner.  
 Item 05 - Planning 08/11/18 - LeadInParticle destroy logic - restructure for clarity.  
