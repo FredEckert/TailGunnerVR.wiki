@@ -29,7 +29,7 @@ Task 01 - Complete 08/14/17 - Use Audacity to clean up & normalize low quality a
 
 Quality Review:
 
-Item 08 - Planning 01/05/19 - Update EnemyShip explosion parts to be real ship parts.  
+Item 08 - Planning 01/05/19 - EnemyShip explosion parts not true to original TailGunner.  
 Item 07 - Planning 08/11/18 - Shield collision - not true to original TailGunner.  
 Item 06 - Planning 08/11/18 - Fight path - not true to original TailGunner.  
 Item 05 - Planning 08/11/18 - LeadInParticle destroy logic - restructure for clarity.  
