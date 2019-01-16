@@ -3,7 +3,7 @@ Welcome to the TailGunnerVR wiki!
 Road Map:  
 
 Task 20 - Planning 06/06/18 - Add laser cannons.  
-Task 19 - Started 01/03/19 - Add aiming reticle.  
+Task 19 - Reviewing 01/15/19 - Add aiming reticle.  
 Task 18 - Reviewing 01/05/19 - Animate enemy ship destruction.  
 Task 17 - Reviewing 01/05/19 - Add destroyed enemy ships.  
 
